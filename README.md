@@ -103,7 +103,7 @@ Training and testing accuracy are compared to understand model performance and i
 ### 1. Clone the repository
 
 ```bash
-git clone "https://github.com/shreyafulwani17-ai/novagen-health-risk-classification"
+git clone https://github.com/shreyafulwani17-ai/novagen-health-risk-classification.git
 ```
 
 ### 2. Navigate to the project directory
